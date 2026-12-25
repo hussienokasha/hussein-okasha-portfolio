@@ -854,3 +854,37 @@ body.nav-open::after {
   box-shadow: 0 12px 30px -24px rgba(0, 0, 0, 0.9);
   border-bottom-color: rgba(236, 234, 226, 0.16);
 }
+
+/* Linked project cards */
+.project-card-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.project-card-link:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 4px;
+}
+.card-link-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: var(--accent);
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.card-link-label span { font-size: 1rem; }
+.project-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center top;
+  margin: 0 0 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) * 0.65);
+  background: var(--dark);
+}
